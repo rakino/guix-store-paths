@@ -156,10 +156,10 @@
 /gnu/store/rbrz7ghsa2s6jmrggmspi1xalafbphkx-ffmpeg-8.1.2-debug
 /gnu/store/si0hpr5znjq1p875smyq9qdvv3y3blbj-ffmpeg-8.1.2-debug
 /gnu/store/vpdr3h7312mpkdf1gi5izr3qfm9cm6sx-ffmpeg-8.1.2-debug
-/gnu/store/80lcwqb4azl70yc6grd386pa0jk2x9ny-firefox-160.0
-/gnu/store/8ad6wmx807xmgm9hxpyzlszdlazhxzbm-firefox-160.0
-/gnu/store/d8j2hwmxwb4jqd3vicr4vvvrmfv6wx3k-firefox-esr-153.7.0esr
-/gnu/store/n5j17hqs7gnwcpw0373vpvdlp4mpzgb7-firefox-esr-153.7.0esr
+/gnu/store/8pf8vr8aca7nr27dgclbxfl7rlw3y26w-firefox-161.0
+/gnu/store/j6sly467hn20klh8c62lhmi8z50y9769-firefox-161.0
+/gnu/store/akjcpj632frknx0ic2xvl6s5ryxq4zy3-firefox-esr-153.8.0esr
+/gnu/store/k223h2f0qaj7ybqh6hkpvwl984axfx7x-firefox-esr-153.8.0esr
 /gnu/store/sq24p2qh8gl675fnlgif4708sn1fbh29-font-apple-color-emoji-18.0d4e1
 /gnu/store/vd2pqgcwqxg4yyz4xs68y9vh4vkmwcx7-font-apple-color-emoji-18.0d4e1
 /gnu/store/pm2m1w2dfkwlzf7jyc0kaiz69v8fmjlc-font-apple-new-york-17.0d5e1
@@ -258,8 +258,8 @@
 /gnu/store/kpy0r4zxn4fsvmgc25ry4w185cgwrm9k-iwlwifi-firmware-20261124
 /gnu/store/aizrgpjs8745wgp05iwzlwdblm83h7y4-leiningen-2.13.0
 /gnu/store/dazyazd89ihdxrcddr7d49zydsahhpqf-leiningen-2.13.0
-/gnu/store/fi73zwc5i8bymngf251m1haphxpp1yhh-lgogdownloader-3.19
-/gnu/store/jnjpnadfz9h0hqfk8cyiasc7b7jknfvr-lgogdownloader-3.19
+/gnu/store/d4r5s9nnaq8h1qakqv8hw96v9qj0vyqh-lgogdownloader-3.20
+/gnu/store/gqaw65341hw9vjih337nv1wv2vf6v2w7-lgogdownloader-3.20
 /gnu/store/3yihz79ysqahk7pawzvjxa8r7lb1k649-libglvnd-1.7.0
 /gnu/store/6j52p355gchir0pbpj9b6hqj7qmm14h1-libglvnd-1.7.0
 /gnu/store/ckkrlr296z68vl21ckfjk1ycrnlq09nx-libretro-genesis-plus-gx-0-0.a80e3b3
@@ -477,7 +477,7 @@
 /gnu/store/mb1xpqx4v7sj2fyhmrqabj8yyajvic0v-sdrplay-3.07.1
 /gnu/store/1vxidbzznv5ilfvr7x5ymcm90rzxcxrk-signal-cli-0.14.5
 /gnu/store/9xy4791dlnaganchaagc7wj5blzd30h9-signal-cli-0.14.5
-/gnu/store/snk7a0r7aiznwp8ldl99nhid3rdbgagz-signal-desktop-8.33.0
+/gnu/store/x8akpk1jiw934dnsrv6zhfdnkh7af19m-signal-desktop-8.36.0
 /gnu/store/ydgaxqyzz681a9m1al61cfhmy4n8bsgd-soapysdrplay3-0.4.1-1.9e5c80c
 /gnu/store/dm9csc4smj6r007yl4l9prngiaj52f5i-sof-firmware-2025.12.2
 /gnu/store/hfn37qh689z51yy9cr6ph7rp9pgq8055-sof-firmware-2025.12.2
