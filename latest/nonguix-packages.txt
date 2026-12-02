@@ -19,7 +19,7 @@
 /gnu/store/cg9wwagjbzj8512ahpl8pj9c9rkk1r49-brscan4-0.4.8
 /gnu/store/dsm9p73g753b886jl5653n01dkvsryng-chromium-embedded-framework-117.2.4
 /gnu/store/gw2fn5c6l189372yl5cp08813g5alngn-chromium-embedded-framework-117.2.4
-/gnu/store/7drpfv39drnzvnszbyj8r3zyhppvp32q-cl-electron-0.0.0-3.f2245dc
+/gnu/store/hwpjw5074vwswkcwbzp96fvy18n1gc36-cl-electron-0.0.0-3.f2245dc
 /gnu/store/pk378l93lsl2g7xd1p7zyz1g8pmlwvfn-clang-runtime-19.1.7
 /gnu/store/zmz4ik5xp2kbxp49hzi22bm9j8fimx5v-clang-runtime-19.1.7
 /gnu/store/achamvwiv5yrj79b4fa461hz749pfgph-clhs-0.6.3
@@ -42,7 +42,7 @@
 /gnu/store/19mlm71fdc7rhg4xvvmidxvayzsrmky5-dxvk-2.0
 /gnu/store/rqz66gj2l24qjj70j8g4fy0i2qwynwss-dyalog-19.0.50027
 /gnu/store/z1f42kaf97hiycqa7c2ldpzp9h97cndy-dyalog-19.0.50027-fonts
-/gnu/store/lxic0065cfg9wk24jqj07imrvyigcymw-ecl-cl-electron-0.0.0-3.f2245dc
+/gnu/store/bcbdp8lqp2m587mddv35w6id7cnrh32g-ecl-cl-electron-0.0.0-3.f2245dc
 /gnu/store/2pbnbv37l6jawah140zp06xd9jdv714f-eduke32-20240316-10564-0bc78c53d
 /gnu/store/gqsl44kyr99l654n92paa9f569748pia-eduke32-20240316-10564-0bc78c53d
 /gnu/store/1a5yx477qkkgx4w4biivazcwg5sdybbk-egl-gbm-1.1.3
@@ -473,7 +473,7 @@
 /gnu/store/5jl0b7bmyaxq6g6z6kiq2x6r8kkl6i8c-rtl8821cu-linux-module-0.0.0-5.bda65aa
 /gnu/store/8hl94c2iz9y1rlygysmkd4kfb6yggvqs-rtl8821cu-linux-module-0.0.0-5.bda65aa
 /gnu/store/24kjxw487hyicp2jcg7m0q3qv7i8a745-rtl8821cu-linux-module-0.0.0-5.bda65aa-checkout
-/gnu/store/q9pvfv6r9mcxjq9w7j4kn46fja8mv6bs-sbcl-cl-electron-0.0.0-3.f2245dc
+/gnu/store/0y4yj017vwljml4p8hwk16y49n7nb4i1-sbcl-cl-electron-0.0.0-3.f2245dc
 /gnu/store/mb1xpqx4v7sj2fyhmrqabj8yyajvic0v-sdrplay-3.07.1
 /gnu/store/1vxidbzznv5ilfvr7x5ymcm90rzxcxrk-signal-cli-0.14.5
 /gnu/store/9xy4791dlnaganchaagc7wj5blzd30h9-signal-cli-0.14.5
