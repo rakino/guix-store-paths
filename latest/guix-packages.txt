@@ -1177,8 +1177,8 @@
 /gnu/store/maxv592wglg5m0dp85sbyd1gl0bs6wgq-bidiv-1.5
 /gnu/store/3w9wyi8ci237caqjf00am5bx10hs2lgs-bigbagkbdtrixxkb-0-0.d01cfc8
 /gnu/store/lm0dhkz7i8iragvfrwsha8pk6fhzn2qk-bigbagkbdtrixxkb-0-0.d01cfc8
-/gnu/store/qvp738z2p0grbp1zz02ysd31x7564rr7-bigloo-4.6a
-/gnu/store/wqinccf8lmb7fgw47dyx59afsdjrkvnk-bigloo-4.6a
+/gnu/store/hma6ismc6phap1rgxlp4zfdv0mj53kh6-bigloo-4.6a
+/gnu/store/zbadz03wqm43zwkb7js3ch2ycsva1kpj-bigloo-4.6a
 /gnu/store/52x4q57yialdc7r5c2z4rklaajzdl3mg-bin-graph-1.2.0
 /gnu/store/pigp8vf532993k1r6mla1j0f6wnkvwd9-bin-graph-1.2.0
 /gnu/store/pdfqgq04apn31hhr00nqr1g34wl2mqzh-binary-ghc-8.10.7
@@ -30810,8 +30810,8 @@
 /gnu/store/pl87h2b2szch6r2js0lwikh0jrihd6c2-minidjvu-0.8
 /gnu/store/2y99gjgv4v2c9dgdddzkm2fz3kb6czix-minifb-0-1.43f8c13
 /gnu/store/qmb7dqc20m4shycfgzy6dmpzz3qcfv2i-minifb-0-1.43f8c13
-/gnu/store/n9pz7ma0fqn09lfq96qark37qs6zzr54-miniflux-2.3.5
-/gnu/store/wbmx6s84zf5iwf8xqxymd2xixa07df5p-miniflux-2.3.5
+/gnu/store/27fzx0pscsi6mj7xbb5as85yqfva92rs-miniflux-2.3.6
+/gnu/store/ffwm9vgwxih684dxx0hcrzlv3fccg4g2-miniflux-2.3.6
 /gnu/store/3f5m3xnh0fin3cqlnnmxbnjvpq8kx7wd-minimap2-2.28
 /gnu/store/la9b7rdjjidrlzwkjiryx3j0pdhm1kxb-minimap2-2.28
 /gnu/store/5ncj2djzjihkadb4sq9nm7c0rx1lx777-minimodem-0.24
@@ -36387,6 +36387,8 @@
 /gnu/store/if7qhglvr6nmwnbcmm1bk2j8nrnq2lzv-prosody-muc-offline-delivery-0-5.493849d
 /gnu/store/kad6x7vshkdh1ik6jasjzi6r0jp0ri1p-prosody-password-policy-0-5.493849d
 /gnu/store/six4k6qcz8yfiz9cgs4pc7icwc1zscw7-prosody-password-policy-0-5.493849d
+/gnu/store/1bkqmlii5fnr1wcasydzlxcbli8ilqps-prosody-privilege-0-5.493849d
+/gnu/store/ph9jilxjr3hzz54b1qr09hqds4nr9l62-prosody-privilege-0-5.493849d
 /gnu/store/43i4nyrvr3577v5bx13fqgw1ykq5fa3n-prosody-register-apps-0-5.493849d
 /gnu/store/k595sqpgrgbc3z8dr2azxl0bm41xcgsp-prosody-register-apps-0-5.493849d
 /gnu/store/pqm0cqnfm2nwqjm5iccqzr101avbvpkr-prosody-rest-0-5.493849d
@@ -75722,10 +75724,6 @@
 /gnu/store/v7vs1c2ky3fbm5s2asnx4jmmdavy2i1n-tree-sitter-verilog-1.0.3
 /gnu/store/8bprbgm423jphc3325rbdx0vhpj8lrwl-tree-sitter-verilog-1.0.3-js
 /gnu/store/kj50gab9518h5753m328ckxdkdps20v5-tree-sitter-verilog-1.0.3-js
-/gnu/store/pflxb2xl3xkjl384jnfar84x2ixfivqp-tree-sitter-vhdl-0.1.1-0.a3b2d84
-/gnu/store/qkwas75kh8fa0b049684p4in0p88ch05-tree-sitter-vhdl-0.1.1-0.a3b2d84
-/gnu/store/nnil2imzkarb7nzq9pgxcy6gxay4m4fj-tree-sitter-vhdl-0.1.1-0.a3b2d84-js
-/gnu/store/zd2y1lhv1vp3dh180gx67chn0pygq2f3-tree-sitter-vhdl-0.1.1-0.a3b2d84-js
 /gnu/store/8nwradb2g6nv3z9rqv1dma4xhfdgfmb2-tree-sitter-vhdl-2.1.0
 /gnu/store/d44as8avvf2m7vi81gkv684i7zywlx6c-tree-sitter-vhdl-2.1.0
 /gnu/store/2gc8snsirxrg6yy6nnnbghhladr4y1m7-tree-sitter-vhdl-2.1.0-js
@@ -77489,6 +77487,8 @@
 /gnu/store/lcs55xja23f4pvq37918cbfcr3a719ka-x86-energy-perf-policy-7.3.5
 /gnu/store/1ln81b6prjxr4nw1q3qgpj1487ca0m6d-xa-2.4.1
 /gnu/store/qby2im8mcgg1v0y6pvz8nwl6dzvnr1k5-xa-2.4.1
+/gnu/store/77l072hqspcv9wc55c9y83y1gjr14b8h-xan-0.61.0
+/gnu/store/nkk9mpz0hf3s1xarfwwrj5pj3kqzsvq1-xan-0.61.0
 /gnu/store/i1n6y6nrc3jsip2yqmydqcs2ma6g9mi9-xandikos-0.4.5
 /gnu/store/qmgwn6d8y1krpzzcbsbdgjgs7ipm5nch-xandikos-0.4.5
 /gnu/store/kvx49zl00aw1mb2j5khfaxga1v69fwwz-xaos-4.3.3

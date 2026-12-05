@@ -156,8 +156,8 @@
 /gnu/store/rbrz7ghsa2s6jmrggmspi1xalafbphkx-ffmpeg-8.1.2-debug
 /gnu/store/si0hpr5znjq1p875smyq9qdvv3y3blbj-ffmpeg-8.1.2-debug
 /gnu/store/vpdr3h7312mpkdf1gi5izr3qfm9cm6sx-ffmpeg-8.1.2-debug
-/gnu/store/8pf8vr8aca7nr27dgclbxfl7rlw3y26w-firefox-161.0
-/gnu/store/j6sly467hn20klh8c62lhmi8z50y9769-firefox-161.0
+/gnu/store/yxhr34cypk3rxp5j19pdw097p8k4x1n6-firefox-161.0.1
+/gnu/store/zpwp8isd9s02aghlpjj9in1hchqqq6s1-firefox-161.0.1
 /gnu/store/akjcpj632frknx0ic2xvl6s5ryxq4zy3-firefox-esr-153.8.0esr
 /gnu/store/k223h2f0qaj7ybqh6hkpvwl984axfx7x-firefox-esr-153.8.0esr
 /gnu/store/sq24p2qh8gl675fnlgif4708sn1fbh29-font-apple-color-emoji-18.0d4e1
@@ -252,8 +252,8 @@
 /gnu/store/nclcqfyychsh6ksaa8dg8792fwrd84wd-ibt-hw-firmware-20261124
 /gnu/store/yk67rx5ldi0l1d4xwk7iac8ijbi3l5hi-intel-media-driver-26.2.0
 /gnu/store/dmsz0xcnq5z23lr3hjdrk76gds74215k-intel-media-driver-nonfree-26.2.0
-/gnu/store/7i9zimfk590n6gcj1gzlxl172dyjs4pv-intel-microcode-20250512
-/gnu/store/850jkn7sjsv4lbqx9qlmyzlh3lmvb864-intel-microcode-20250512
+/gnu/store/mgjwp7ahra9k4hg90h8pv9sab0qb8aiw-intel-microcode-20261110
+/gnu/store/qnc1pgrizznd03l22k1fqi3ka8qq9b0b-intel-microcode-20261110
 /gnu/store/2iyi68yqm5rl518rkw9vkpq39xm2mwl3-iwlwifi-firmware-20261124
 /gnu/store/imaiq5jrphwdsqb3pq0rrc9xqs0wnbc8-iwlwifi-firmware-20261124
 /gnu/store/aizrgpjs8745wgp05iwzlwdblm83h7y4-leiningen-2.13.0
@@ -477,7 +477,7 @@
 /gnu/store/mb1xpqx4v7sj2fyhmrqabj8yyajvic0v-sdrplay-3.07.1
 /gnu/store/1vxidbzznv5ilfvr7x5ymcm90rzxcxrk-signal-cli-0.14.5
 /gnu/store/9xy4791dlnaganchaagc7wj5blzd30h9-signal-cli-0.14.5
-/gnu/store/x8akpk1jiw934dnsrv6zhfdnkh7af19m-signal-desktop-8.36.0
+/gnu/store/0y7q56cab2q8xm1jc4l32ayv8q35d962-signal-desktop-8.37.0
 /gnu/store/ydgaxqyzz681a9m1al61cfhmy4n8bsgd-soapysdrplay3-0.4.1-1.9e5c80c
 /gnu/store/dm9csc4smj6r007yl4l9prngiaj52f5i-sof-firmware-2025.12.2
 /gnu/store/hfn37qh689z51yy9cr6ph7rp9pgq8055-sof-firmware-2025.12.2
