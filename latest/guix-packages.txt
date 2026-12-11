@@ -29319,8 +29319,6 @@
 /gnu/store/pc7y8zhqb8hk7cdj6x1jfh1b1a4rvvjm-libyubikey-1.13
 /gnu/store/c13cp0vlf2wda4i4078cjj4m8ngfc5vb-libyuv-1922
 /gnu/store/djaifj3pzwlkps46k8dvmxdgrn89rf6f-libyuv-1922
-/gnu/store/f8g9l0dvw983hj0x4j5gbafybf9fx60y-libzapojit-0.0.3-1.99d49ba
-/gnu/store/vzb6amlvzfv1cikza0wc5pacgsm1ky3h-libzapojit-0.0.3-1.99d49ba
 /gnu/store/298fxq40gmmbaqlpphpsy98vd565jbqa-libzen-0.4.41
 /gnu/store/ch6wrq4j8b8xw36fcrai6dikxrshnpgr-libzen-0.4.41
 /gnu/store/2zm0218rq9d64i06szij40vl495cbw4x-libzim-9.8.1
@@ -75090,8 +75088,8 @@
 /gnu/store/j65ssa5jvd61viwd6yyvm4qq7a44yaq7-trayer-srg-1.1.8
 /gnu/store/40vz7f4z687jczairn4a73lgpbywvyml-tre-0.9.0
 /gnu/store/idvym1jsc7prwgzd37svz2yp51i8v6lb-tre-0.9.0
-/gnu/store/3614lf8gvng3sgycpcnmgglxwb777ans-trealla-4.0.36
-/gnu/store/vpv5kdhn4vi359yvkfdy7r5ym3bxlk43-trealla-4.0.36
+/gnu/store/8bv5wcbz25f6c0q5nyj1akkqn9ss68f1-trealla-4.0.42
+/gnu/store/b1hp4ifr8scyml42l9167bc8aldm8jr6-trealla-4.0.42
 /gnu/store/d78jays5hx0vanpr1axnna69n7vcyh94-tree-2.3.2
 /gnu/store/wmldfm7y4c5q6zq6p4mljciik96f5gyz-tree-2.3.2
 /gnu/store/davmaq6nzwrx44zy7w5bwqjxb36hhbs5-tree-sitter-0.25.3
