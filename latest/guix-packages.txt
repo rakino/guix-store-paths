@@ -4011,6 +4011,8 @@
 /gnu/store/9hj9fxnrx4bdc92a51ysjz5cb84fngpr-cl-yxorp-1.1.1
 /gnu/store/rmgnxm5wc076y4y277cpk0w2mnrx1jvz-cl-yxorp-cli-1.1.1
 /gnu/store/wvjvcppdzm766im0ld1wqin20v1s31ra-cl-yxorp-cli-1.1.1
+/gnu/store/kdqhq0djbx80qbjrrx5r8yhdr7rf6mf2-cl-z3-0.0-0.3c28ac7
+/gnu/store/xl8ka6gcrnwhiqpryvrhlsnd9xcgpvyk-cl-z3-0.0-0.3c28ac7
 /gnu/store/9vinxp1f434w2crn4sf7bzr96p7iydcf-cl-z85-1.0-1.85b3951
 /gnu/store/f925zxbnn8i641nhb4jc6qsrqjv4qngf-cl-z85-1.0-1.85b3951
 /gnu/store/7krxbynakfqbkba2fckgiz91p72qbrbj-cl-zip-0.0.0-1.688b154
@@ -6238,8 +6240,6 @@
 /gnu/store/qifz31spyjxlhws872rdrcwdms4wii06-ecl-cl-gserver-1.8.0
 /gnu/store/0g3lvmw1z2m2r7mqrdq8dd1kkc62z2ss-ecl-cl-gss-0.0.0-1.60086f4
 /gnu/store/a721bvab317xfcdk3bxfm202g3yzqzp5-ecl-cl-gss-0.0.0-1.60086f4
-/gnu/store/85nmby53465i4igxp3pvcrhiycgswwa0-ecl-cl-gtk4-1.0.0-3.b3e69da
-/gnu/store/jlhv1jq4v2rvwghwylc5d81bqm2xf1rl-ecl-cl-gtk4-1.0.0-3.b3e69da
 /gnu/store/mmg5da3d2h17jw03wd636bxvvcbfsz4w-ecl-cl-hamt-0.0.0-1.7a99eaa
 /gnu/store/ylp184373ng0a0y2nkvw4syq6ap1mby2-ecl-cl-hamt-0.0.0-1.7a99eaa
 /gnu/store/ia5g036fjwfs5r2zxhjgv6qs3zxdjvqw-ecl-cl-hash-util-0.1.7-0.7f88cb7
@@ -6472,6 +6472,8 @@
 /gnu/store/mshncvypxqcbqfqk1jxp755x0ikazh9k-ecl-cl-yacc-0.4
 /gnu/store/7vw6gilsn2l4yf47whk6gkdyv9rfr2q6-ecl-cl-yaml-0.1-1.c3202be
 /gnu/store/m9sc9vdcx13v0h5lqpv5ahc3mv26jc3k-ecl-cl-yaml-0.1-1.c3202be
+/gnu/store/4kpbph6m6xqb9bmx1k90pi91z4vk2yp9-ecl-cl-z3-0.0-0.3c28ac7
+/gnu/store/cdkacb1fw8bp08dapbih01s211qhp3xq-ecl-cl-z3-0.0-0.3c28ac7
 /gnu/store/8bsvnj6x7rnvz0q6922src5v6cp4hv28-ecl-cl-z85-1.0-1.85b3951
 /gnu/store/ac3nwjfz4c6xxb0jw1b335v7jzkgjpdy-ecl-cl-z85-1.0-1.85b3951
 /gnu/store/hvsjbvrm8f254skr2f6za67941jh97ys-ecl-clache-0.2.1-1.1129767
@@ -53359,6 +53361,8 @@
 /gnu/store/k2d7xvzfalb2d6n7lvcrhk99qv03925q-sbcl-cl-yacc-0.4
 /gnu/store/0hj6ndrvi0p7vajrac74g3naxf4bzkvf-sbcl-cl-yaml-0.1-1.c3202be
 /gnu/store/n84jfxdv07nr94j9253p69xg3m1hcwlj-sbcl-cl-yaml-0.1-1.c3202be
+/gnu/store/fhl07f078di21dapknd87h8qgdhian3l-sbcl-cl-z3-0.0-0.3c28ac7
+/gnu/store/q2h5r9bm8nnqja07mynv8vry61bp7gf6-sbcl-cl-z3-0.0-0.3c28ac7
 /gnu/store/pja312y6sxsdaap173iksl5fm1ba7q8x-sbcl-cl-z85-1.0-1.85b3951
 /gnu/store/rc3ihhdx6946gq4d8g6z2q1lknm1763d-sbcl-cl-z85-1.0-1.85b3951
 /gnu/store/b2wr0cgi3yq9ijm02jg2d3cbyw0d857l-sbcl-clache-0.2.1-1.1129767
@@ -75088,8 +75092,8 @@
 /gnu/store/j65ssa5jvd61viwd6yyvm4qq7a44yaq7-trayer-srg-1.1.8
 /gnu/store/40vz7f4z687jczairn4a73lgpbywvyml-tre-0.9.0
 /gnu/store/idvym1jsc7prwgzd37svz2yp51i8v6lb-tre-0.9.0
-/gnu/store/8bv5wcbz25f6c0q5nyj1akkqn9ss68f1-trealla-4.0.42
-/gnu/store/b1hp4ifr8scyml42l9167bc8aldm8jr6-trealla-4.0.42
+/gnu/store/f2rq30pi40jnh2r0qyc8y6q6ifwf4p6c-trealla-4.1.1
+/gnu/store/xyxzx6lwnq8g2cdhr9m422pwwcvji6an-trealla-4.1.1
 /gnu/store/d78jays5hx0vanpr1axnna69n7vcyh94-tree-2.3.2
 /gnu/store/wmldfm7y4c5q6zq6p4mljciik96f5gyz-tree-2.3.2
 /gnu/store/davmaq6nzwrx44zy7w5bwqjxb36hhbs5-tree-sitter-0.25.3
@@ -75829,8 +75833,8 @@
 /gnu/store/ixxzb0ycya0ch166y97xbbaygwl6az6r-trio-1.16
 /gnu/store/l0hgbqlqb1xdlhg6rsr0vz8kkrxp6y49-trisquel-keyring-2022.10.19
 /gnu/store/vkgyh75791n9fcwm28x724zpbqc13f09-trisquel-keyring-2022.10.19
-/gnu/store/8iaig1536mmjiph0m9z2zxamhwypj5wy-trizbort-qt-1.0.1
-/gnu/store/pz0ccnlnngvn6l8kxxfaiykl46227phk-trizbort-qt-1.0.1
+/gnu/store/fcbbbasjjyk7zlh83qgf51nqrlcqm5zg-trizbort-qt-1.1
+/gnu/store/fix91nkmw3nv1s0v2bdgpd9x2a6z1i27-trizbort-qt-1.1
 /gnu/store/di3ygjnbyqzi6mkjgifhkxscb35f3c8d-trompeloeil-49
 /gnu/store/ialvj76xdznkrsl008g20cqgra6ap8n3-trompeloeil-49
 /gnu/store/g2zzwz1i1k05kp1lz6mn6bcx1wd98h91-trueprint-5.4
