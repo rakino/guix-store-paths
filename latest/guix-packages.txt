@@ -28845,8 +28845,8 @@
 /gnu/store/w7sy92in9lwgybv0nlsk5ddd14i6s339-libretro-slang-shaders-0-1.82d91f7
 /gnu/store/f73r361284i8j52kj7dv8v1pz47gpmy5-librevenge-0.0.5
 /gnu/store/rx0znpi0vgqspqawm9xbnnym6knfpqcg-librevenge-0.0.5
-/gnu/store/52fl8lsdk077n3024qmd5srh76z22f26-librewolf-161.0.1-1
-/gnu/store/cv8ngd6vms12h6j2jvg8s8qlilnisf5s-librewolf-161.0.1-1
+/gnu/store/vs9h7680vn7n0dhyhb21c8ijpfs7lfd9-librewolf-162.0-1
+/gnu/store/yp5b1v7awx14viphzaqpswsbykqvmxvw-librewolf-162.0-1
 /gnu/store/5a4786rf69qq92qjvv34nlddyjg95jzf-librime-1.17.0
 /gnu/store/waqhnx1c74fmw92ayzpzr8vc3x9lsx34-librime-1.17.0
 /gnu/store/3x18l4wg2vldw911rhfx9k0iyx0pgif0-librocket-1.3.0.0
@@ -32163,6 +32163,12 @@
 /gnu/store/8f50blwnd0vw4smyn3pyi5f54h5s7i65-nss-rapid-3.133-bin
 /gnu/store/1p8gdbaa6q9n05xw39jr8as6h2yvhcpm-nss-rapid-3.133-static
 /gnu/store/3sf22nkmhb0sf7yc75b9lfra1hl5649c-nss-rapid-3.133-static
+/gnu/store/hiszkz9yynyc89730q2i00211k7d7sa3-nss-rapid-3.134
+/gnu/store/q3lqqhkgdifwf5rjgdis36l74947i232-nss-rapid-3.134
+/gnu/store/bim9wa8c6pmgjai8fw09ws3lqd1zfhrx-nss-rapid-3.134-bin
+/gnu/store/wmgjm7cljxs8zpr4p48l9as0ay708phs-nss-rapid-3.134-bin
+/gnu/store/gjgqcl11fqx6j2x6lm99a7bk4bar4qyl-nss-rapid-3.134-static
+/gnu/store/v20zl0maiq577pss17300nvqrbwfvdg8-nss-rapid-3.134-static
 /gnu/store/31hmi9p66gzvkx4mq7y7ad8svxca2yz8-nss-wrapper-1.1.16
 /gnu/store/6vmmr9a1pfgxw0hrlq9r2ayr3bp2v214-nss-wrapper-1.1.16
 /gnu/store/81g0hi1063ipbj7p3ma6anqk43h4jafc-nsxiv-34
