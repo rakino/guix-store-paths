@@ -8768,8 +8768,8 @@
 /gnu/store/lprma3bkx4y4d3m0wb56yjqb5pna8r9y-emacs-difftastic-1.0.0
 /gnu/store/2xwbbjq5zp48md3g8jwg30zia18n88mz-emacs-diminish-0.46-1.fd486ef
 /gnu/store/zm3v7sdv5i5fya3hmwznnzfkhb2zyhbi-emacs-diminish-0.46-1.fd486ef
-/gnu/store/ans0r6yy54y1vijpn2vgprz1mrwiwqy9-emacs-dimmer-0.4.3-1.bbab62f
-/gnu/store/na0nqrzmxgqkqm4i9axa298kf5g37ddk-emacs-dimmer-0.4.3-1.bbab62f
+/gnu/store/9mjj9063rqxxkvkga4dq592jx0v9ym8n-emacs-dimmer-0.4.3-2.5525d29
+/gnu/store/pawikcxpa927dvmbrnsb4skvgjmi2z00-emacs-dimmer-0.4.3-2.5525d29
 /gnu/store/78gaxlj6fik4q5xcajjkmqq7qbl91dx5-emacs-dir-treeview-1.4.0
 /gnu/store/wzn9dyiq6cbjs5by8sc3jfkqkhwbby0l-emacs-dir-treeview-1.4.0
 /gnu/store/8pr48qz4lxnkr2glj27843whjazanhjz-emacs-dir-treeview-themes-1.0.3-1.8e28c25
@@ -23204,6 +23204,8 @@
 /gnu/store/ncbzi3ms3ysdbcw9256ld5g15z5xq30x-guix-1.5.0-8.da72b1c
 /gnu/store/35gj6my33nrxl7daxlhh1jbx4pph1myv-guix-backgrounds-0.1
 /gnu/store/j4wqm5v2xryjqh0ng8mjr8p2dnb747sk-guix-backgrounds-0.1
+/gnu/store/7la48jwslbvx2chig5j3lzkk0zqwxwhr-guix-bisect-0.0.1
+/gnu/store/z78p2bxwjp3b4zrcbnmav9i8z8x6ylh6-guix-bisect-0.0.1
 /gnu/store/865n8bj96k20q8xxg8pjcfs0vx9db1cp-guix-build-coordinator-0-146.e37ae16
 /gnu/store/sij40cfqjbzv9f3lkri39avnrxlzmh1z-guix-build-coordinator-0-146.e37ae16
 /gnu/store/69gni1yjgqj04302s7akc42qj6c12wy9-guix-build-coordinator-agent-only-0-146.e37ae16
@@ -23221,8 +23223,8 @@
 /gnu/store/cqjnpbjkpxs1zcc6jrp3lmhmh8cikbp9-guix-diff-drv-0.0.3
 /gnu/store/cki17042vkc3m9ylbmqmy5dnfjwchxdn-guix-explorer-0.0.0-0.f821e3e
 /gnu/store/srpccyclslr13dfxyaiar93a3arg2r6k-guix-explorer-0.0.0-0.f821e3e
-/gnu/store/vyan5qhrpdnn6d4r9lrzqyxmjdxgi1ih-guix-extension-collection-1.5.0-8.da72b1c
-/gnu/store/ywazs0m3i4hdmishpcb00ka59ix4bjsh-guix-extension-collection-1.5.0-8.da72b1c
+/gnu/store/78iwn9xg4vp7hh1dg2glrahy41dksi5s-guix-extension-collection-1.5.0-8.da72b1c
+/gnu/store/dspymxc882k27wznmsfha1zfr5r1100b-guix-extension-collection-1.5.0-8.da72b1c
 /gnu/store/k68yxqk9w81i6n9nhzn2yki623yagd53-guix-icons-0.1
 /gnu/store/qzvlvkp5id17gqix6ifd3j1csnvpq580-guix-icons-0.1
 /gnu/store/2gisl1csjgcxz7zvmx0bfz8rkdn4bil6-guix-jupyter-0.3.1
@@ -41915,8 +41917,8 @@
 /gnu/store/xjv1ii9m84ymm97r53421hdyir9rvff0-python-qemu-qmp-0.0.0a0
 /gnu/store/350dnbfkn3vk8miir8w9hcnxxrpk82rn-python-qnorm-0.9.0
 /gnu/store/h1fyvqvnbcq41m8ljrp3pc8bd82w5lc0-python-qnorm-0.9.0
-/gnu/store/chamggzfbxgk2z8my3dysbb2h9wwiasp-python-qrbill-1.1.0
-/gnu/store/dlr1sh4q8nagmfqzifbfd364sn7w2nj6-python-qrbill-1.1.0
+/gnu/store/1ykpwhz1xr0wkm2m77cmzf4pw42pdjr1-python-qrbill-1.3.1
+/gnu/store/xv60h8cpblj9zy72r3j002vp5spmg3zc-python-qrbill-1.3.1
 /gnu/store/f3666n4fzyn7qnr6xw2y856mm5x8d8id-python-qrcode-8.2
 /gnu/store/qikvgbxy2dpkhsh38m2ibg1fs3x71lpf-python-qrcode-8.2
 /gnu/store/hdhiaixvymflmhrvlaph04l7bvnmh9sx-python-qrcodegen-1.8.0
@@ -75082,8 +75084,8 @@
 /gnu/store/n3qi3rghza3h4wmiqp1wfddcwc0q0iis-trayer-srg-1.1.8
 /gnu/store/40vz7f4z687jczairn4a73lgpbywvyml-tre-0.9.0
 /gnu/store/idvym1jsc7prwgzd37svz2yp51i8v6lb-tre-0.9.0
-/gnu/store/1c96h6awxbarp3sgf3n0b8v9ch8dynnd-trealla-4.1.20
-/gnu/store/h268sb9lx1wncmq9jpa71crwyvi1bbyh-trealla-4.1.20
+/gnu/store/5c5x51xksff6anymb6dzc1z24q3hfjq7-trealla-4.1.24
+/gnu/store/9vjpycvmvcyx9himqy05c0hjvf0v66jk-trealla-4.1.24
 /gnu/store/d78jays5hx0vanpr1axnna69n7vcyh94-tree-2.3.2
 /gnu/store/wmldfm7y4c5q6zq6p4mljciik96f5gyz-tree-2.3.2
 /gnu/store/davmaq6nzwrx44zy7w5bwqjxb36hhbs5-tree-sitter-0.25.3
