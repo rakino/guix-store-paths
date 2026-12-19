@@ -28847,8 +28847,8 @@
 /gnu/store/w7sy92in9lwgybv0nlsk5ddd14i6s339-libretro-slang-shaders-0-1.82d91f7
 /gnu/store/f73r361284i8j52kj7dv8v1pz47gpmy5-librevenge-0.0.5
 /gnu/store/rx0znpi0vgqspqawm9xbnnym6knfpqcg-librevenge-0.0.5
-/gnu/store/lps8lh06047vgxy2cjyk733ddadx1c3a-librewolf-162.0-1
-/gnu/store/vs9h7680vn7n0dhyhb21c8ijpfs7lfd9-librewolf-162.0-1
+/gnu/store/c937ql8z6v14f36c0f2z9v307j5nmvay-librewolf-162.0.1-1
+/gnu/store/ld9vvpy0zrd30z3gcrk7s4xll8ca2m61-librewolf-162.0.1-1
 /gnu/store/5a4786rf69qq92qjvv34nlddyjg95jzf-librime-1.17.0
 /gnu/store/waqhnx1c74fmw92ayzpzr8vc3x9lsx34-librime-1.17.0
 /gnu/store/3x18l4wg2vldw911rhfx9k0iyx0pgif0-librocket-1.3.0.0
@@ -29651,8 +29651,8 @@
 /gnu/store/l30c7mkxiln3fj74sipljdjpqdp6f4rl-lokke-0.0.0-3.396a7c3
 /gnu/store/3b6hpn0gsic52ng55sxpymykvslz5h01-loko-scheme-0.13.0
 /gnu/store/m804x371s4c6cxpdcjlrl7yc56da7h1f-loko-scheme-0.13.0
-/gnu/store/6z7ib5djz16v8y87xcx6n2q2vdbclpg5-loksh-7.9
-/gnu/store/sdlkzq2xdsazldi0ilavh1h9jflsijyh-loksh-7.9
+/gnu/store/8x5qad8j158fdpqa2129vcgkk2symfla-loksh-8.0
+/gnu/store/gcjlp9hwvzcrgn1z7pj842wayv24qgq1-loksh-8.0
 /gnu/store/1jiqp5212ay4854d7rmlpyirjmvkb3xm-lolcat-1.5
 /gnu/store/z9wiid5ja66dlyfqwm1nnh4vsqsf0f57-lolcat-1.5
 /gnu/store/ag9f5qil33ydr7srn36cggr17wxmnxh2-lolcode-lci-0.11.2-0.6762b72
@@ -75084,8 +75084,8 @@
 /gnu/store/n3qi3rghza3h4wmiqp1wfddcwc0q0iis-trayer-srg-1.1.8
 /gnu/store/40vz7f4z687jczairn4a73lgpbywvyml-tre-0.9.0
 /gnu/store/idvym1jsc7prwgzd37svz2yp51i8v6lb-tre-0.9.0
-/gnu/store/5c5x51xksff6anymb6dzc1z24q3hfjq7-trealla-4.1.24
-/gnu/store/9vjpycvmvcyx9himqy05c0hjvf0v66jk-trealla-4.1.24
+/gnu/store/mq5rsay09i3mm1i2c48g660qbf4mnim0-trealla-4.1.32
+/gnu/store/x706p55c8mp0v066v204s7289x1bb4b4-trealla-4.1.32
 /gnu/store/d78jays5hx0vanpr1axnna69n7vcyh94-tree-2.3.2
 /gnu/store/wmldfm7y4c5q6zq6p4mljciik96f5gyz-tree-2.3.2
 /gnu/store/davmaq6nzwrx44zy7w5bwqjxb36hhbs5-tree-sitter-0.25.3
