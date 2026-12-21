@@ -156,8 +156,8 @@
 /gnu/store/lrgnhmgzbngjpcf8yds1902madxkzx5r-ffmpeg-8.1.2-debug
 /gnu/store/vpdr3h7312mpkdf1gi5izr3qfm9cm6sx-ffmpeg-8.1.2-debug
 /gnu/store/vrj4mimdzv80hrl2sc577bi4jpzcy3p3-ffmpeg-8.1.2-debug
-/gnu/store/ag4skzs6yj6yjniw9k0w5s97paa0gqzw-firefox-162.0
-/gnu/store/vvv2pr2xgb71cd6dy3pxv9z9xbwvqbp3-firefox-162.0
+/gnu/store/28d641cv5kprcqdzydvvxpxax70nw8kf-firefox-162.0.1
+/gnu/store/q5zrlsp2wnrblvdlp9cpmcz7adqivpsx-firefox-162.0.1
 /gnu/store/pjgjnnd9fvcqk30wc7kh1ng8pk2br5v6-firefox-esr-153.9.0esr
 /gnu/store/qmlfv9va2rj9alwvb8awcach7qsj3f2r-firefox-esr-153.9.0esr
 /gnu/store/sq24p2qh8gl675fnlgif4708sn1fbh29-font-apple-color-emoji-18.0d4e1
