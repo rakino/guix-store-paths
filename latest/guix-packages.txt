@@ -52691,8 +52691,8 @@
 /gnu/store/x6xk08p7v7fplqd5xzj5qvr2w4qbyzx5-sambamba-1.0.1-0.dba65af
 /gnu/store/6zv5hfasrwjml1bi8m8snq8xk1ln4wyh-samblaster-0.1.26
 /gnu/store/v645s6r918kmk2ppcqfw7zjrgyh2i1ph-samblaster-0.1.26
-/gnu/store/dzwznm94bkqjsdj2hp6dn0ml5hzhw1r9-sameboy-1.0.4
-/gnu/store/lwjshvlpmp9rj9yfamzgr30x1n17jhzr-sameboy-1.0.4
+/gnu/store/8l9a3szvjpn98v9hha7v38g9g3dlh1sr-sameboy-1.0.5
+/gnu/store/xy0n9zzbzal3m2dali3fxbnx0mdsm8g4-sameboy-1.0.5
 /gnu/store/hplp1mn50f54hq26lpgqw75018wl7n3l-samplebrain-0.18.5
 /gnu/store/lsklp5pdcbpnprhza3lz9bfldjkfkgnc-samplebrain-0.18.5
 /gnu/store/hy44qaaz41yqnxsnzvp0z7igfz835yjw-samplv1-1.3.2
