@@ -4733,10 +4733,6 @@
 /gnu/store/ypn8xa2xzhmh2rm6bwdmxraihblpc0jw-cm-0.4.4
 /gnu/store/4bp93zwwnd1nrahg4x67kg98wx953b8b-cm256cc-1.1.1
 /gnu/store/wpg99vlvv99c4yaa5amaa9g1gd03p688-cm256cc-1.1.1
-/gnu/store/64x7r4qavdghamn9a0np5khy550jiyqm-cmake-3.25.3
-/gnu/store/ijym0s5mw65h8nchl4j5gj8i99ym9zbd-cmake-3.25.3
-/gnu/store/15sya2nldhppcdghh4gf9lcb7zg5ggaq-cmake-3.25.3-doc
-/gnu/store/18zxk361dbhlc55d61wxhx28gly6wcrc-cmake-3.25.3-doc
 /gnu/store/1q3sln6b0wf1aqngnyri71c0rfixv8hr-cmake-4.1.3
 /gnu/store/mm80xcjc72knk3nkvi24agy4ngyv7irr-cmake-4.1.3
 /gnu/store/1fvcl4h2n9xq86zrrf4vypz264cm0bil-cmake-4.1.3-doc
@@ -31052,8 +31048,6 @@
 /gnu/store/zmxd74233mh3b3q3ksyqfixqiqazd31y-morse-cmake-0.0.0-0.3f74c79
 /gnu/store/3xxlpnsw9w4p7wld27261m15m9bg86j2-morss-20221213.2216
 /gnu/store/qra7hdf2s58y2daa42w185s2lkar9z7b-morss-20221213.2216
-/gnu/store/gg1m7ndd7pfw1mzrjbz7qi5h053jbc02-mosaicatcher-0.3.1
-/gnu/store/kda32qkff1md5j0fjpidbpf7116q8cza-mosaicatcher-0.3.1
 /gnu/store/5rhw6x167l96mc71733vw5ahaykpzc4b-mosaik-2.2.30
 /gnu/store/1xh78j9im3p2477p9wy31i4217j76z1z-mosh-1.4.0
 /gnu/store/9awxfmjkl49m4z5ffahb6zy407xx8csk-mosh-1.4.0
@@ -39987,8 +39981,6 @@
 /gnu/store/kk0kdnwcxybrv15x5728wg9d2p0zsvcr-python-moderngl-5.12.0
 /gnu/store/47xadpfzn3pliliwp1vl6ckyf0zx275d-python-moderngl-window-3.1.1
 /gnu/store/frrn3yrqdp226hdj6vx8inbrmbfn1fcl-python-moderngl-window-3.1.1
-/gnu/store/2hmzkdjbw3lra8ay8qdiawppcz53jbh0-python-modin-0.37.1
-/gnu/store/a75c1421ccxqi355x1mi9scj30iqxw63-python-modin-0.37.1
 /gnu/store/3a7mwrdgmmjmnlgwma3kp0wkbcssqn1g-python-mofapy2-0.7.4-0.45d7e90
 /gnu/store/scs58whd0hvmcsi0fwfkx17b6q8ykx3x-python-mofapy2-0.7.4-0.45d7e90
 /gnu/store/z9ypqj1iapx8vk3bx1si0dd9kkjvsvkr-python-mofax-0.3.7-1.e4821fe
