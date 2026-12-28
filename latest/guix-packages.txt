@@ -22796,8 +22796,8 @@
 /gnu/store/p0hiris8q4ls94ciybmbv1rfwnkqi8jk-guile-gitlab-0.2.1
 /gnu/store/s78rsl42f6mhb0y5n4naz1rmqlasqhyd-guile-gnutls-5.0.3
 /gnu/store/sij6k15vmlp1kkcimdqmx000q55axb95-guile-gnutls-5.0.3-debug
-/gnu/store/1alx7swhrc5l6793c3i893hg00kj8k7b-guile-goblins-0.18.0
-/gnu/store/f3l0hf16z0n2z4s70dqpa3gfc9il0yiq-guile-goblins-0.18.0
+/gnu/store/lh2hfmjqgam1kb9cxlzc5ksg1c0msjbm-guile-goblins-0.19.0
+/gnu/store/xan8va4vy1kg6bpd1qa9nwxh22vnlh9z-guile-goblins-0.19.0
 /gnu/store/n3n979rixh7f561cg000rky3d0sd0qmy-guile-gsl-0.0.1-2.d33de92
 /gnu/store/qwc8jl7vkpq13yicqaj412yfsbi6dzal-guile-gsl-0.0.1-2.d33de92
 /gnu/store/c7b5vgdwqmkjzr56qfznaxdg3jka1mav-guile-gspec-1.1.0
@@ -22878,6 +22878,8 @@
 /gnu/store/sgfyjh7dasswpikbbc6wcz83m19n44r4-guile-next-3.0.11-1.b0f6549
 /gnu/store/mzm5nb4ymmcpn3smqazxpc038qz8n0ng-guile-next-3.0.11-1.b0f6549-debug
 /gnu/store/p9i4a1aqj9iinvb27z020axgk0pvngg1-guile-next-3.0.11-1.b0f6549-debug
+/gnu/store/9d0lgz0xyi3k4q0852lmlkzlsy47zw6y-guile-noise-0.1.0
+/gnu/store/c8yifz781wnhmkyd8m0iqhdn034k1bz8-guile-noise-0.1.0
 /gnu/store/3s22k7g6nm6zf8brw7q799rz3p657adx-guile-oauth-1.3.0
 /gnu/store/6jwb09f35iw6hqhqs5sx4nlrcwgx4bl9-guile-oauth-1.3.0
 /gnu/store/5phdsxqf8s7rb0hfirhx0hd8wp073c53-guile-openai-0.2-1.751cd5d
@@ -55327,8 +55329,8 @@
 /gnu/store/k953vyg1lwvksqnds30q3996spg50gy9-snooze-0.6
 /gnu/store/nai586d0kg7zf3kj2mw0ghylwpbpghch-snowflake-proxy-2.14.1
 /gnu/store/v6m2v7ds0hb0305i9aqhij5b7vbrjrnk-snowflake-proxy-2.14.1
-/gnu/store/1hb2hny6rbga4p91hr6y1yx59nm26cp0-snuik-0.2
-/gnu/store/vvrasy4mrf1clk3dljmv8bbqyby8ra8j-snuik-0.2
+/gnu/store/j4vypzkcvny31k7azdpqqjdv41pdxnjn-snuik-0.2
+/gnu/store/xpdhywf2zx9dz7lsaaigwcymrqwfz78y-snuik-0.2
 /gnu/store/37hwi6c23rh4y84rp2bcpgg9vg0sqw5g-soapy-power-1.6.1
 /gnu/store/9bwqsimaya8c7scgb343ww5qhik7a73d-soapy-power-1.6.1
 /gnu/store/lw9zyf9z0xq97d38z2hq0wzkms52ma9x-soapyairspy-0.2.0
@@ -75061,8 +75063,8 @@
 /gnu/store/n3qi3rghza3h4wmiqp1wfddcwc0q0iis-trayer-srg-1.1.8
 /gnu/store/40vz7f4z687jczairn4a73lgpbywvyml-tre-0.9.0
 /gnu/store/idvym1jsc7prwgzd37svz2yp51i8v6lb-tre-0.9.0
-/gnu/store/9bj7xzwhpvfhwx8mszdb8qc4ljaxd3hn-trealla-4.2.9
-/gnu/store/gmxbybdj0cvaj6bfxd5js4qdpy9zdckf-trealla-4.2.9
+/gnu/store/8gc6xhymlr1srasmsw7d3h9d0b94n2gr-trealla-4.2.12
+/gnu/store/x8i4d3zhwxb5q9k8j9y4fbnv4skf9jhq-trealla-4.2.12
 /gnu/store/d78jays5hx0vanpr1axnna69n7vcyh94-tree-2.3.2
 /gnu/store/wmldfm7y4c5q6zq6p4mljciik96f5gyz-tree-2.3.2
 /gnu/store/davmaq6nzwrx44zy7w5bwqjxb36hhbs5-tree-sitter-0.25.3
