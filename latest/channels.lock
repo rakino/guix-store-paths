@@ -12,7 +12,7 @@
        (name 'guix)
        (url "https://git.guix.gnu.org/guix.git")
        (branch "master")
-       (commit "07d3512890f648eb603f7de20408b04f19bc18d7")
+       (commit "37cd67e3f3ce5df77980d72431169d7c89a8e6be")
        (introduction
         (make-channel-introduction
          "9edb3f66fd807b096b48283debdcddccfea34bad"
